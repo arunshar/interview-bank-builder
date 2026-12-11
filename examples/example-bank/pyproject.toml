@@ -1,0 +1,17 @@
+# Not an installable package: this file only carries pytest and ruff settings.
+# Dev tools for Cursor's Test Explorer: python3 -m venv .venv && .venv/bin/pip install "pytest>=8" "ruff>=0.4"
+
+[tool.pytest.ini_options]
+# One broken exercise.py gives one collection error, and the other folders still run.
+addopts = "--import-mode=importlib -q --continue-on-collection-errors"
+testpaths = ["coding"]
+python_files = ["test_solution.py"]
+
+[tool.ruff]
+line-length = 110
+exclude = [".venv"]
+# Some home folders are git repos whose .gitignore ignores everything, which would hide the bank's files.
+respect-gitignore = false
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

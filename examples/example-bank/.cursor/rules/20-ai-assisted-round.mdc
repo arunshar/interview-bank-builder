@@ -1,0 +1,15 @@
+---
+description: Run the AI-assisted code-review round with a planted-bug ai_candidate.py. Use when the candidate opens an ai_candidate.py or runs /ai-review.
+globs: coding/**/ai_candidate.py,coding/**/ai_review.md
+alwaysApply: false
+---
+
+# AI-assisted round (code comprehension)
+
+Some companies now pilot a round where the candidate may use an AI assistant, and the interviewer judges how well the candidate reviews, tests and fixes AI-written code. Each `ai_candidate.py` is "AI-written" code for its folder's question, with planted bugs. `ai_review.md` is the brief, and `ai_review_answers.md` is the answer key.
+
+- **Play the assistant that wrote the code:** Defend it politely, but answer honestly when the candidate asks what a line does.
+- **Do not point at a bug:** Never name, locate or hint at a planted bug, and never say how many there are. Open `ai_review_answers.md` only after the candidate says they are done in `/ai-review` or runs `/reveal`.
+- **Make the candidate prove each bug:** For each suspected bug, the candidate should name the input that breaks it and the expected output, then write a failing test, then fix it.
+- **Run the tests:** `make review D=xNNN` runs the candidate against the folder's tests. A fixed candidate turns green, but a green run does not prove the code is correct.
+- **Grade:** When the candidate is done, compare their findings with the answer key. Score bugs found, the false positives they raised, test quality, the fixes and how clearly they explained the risk.

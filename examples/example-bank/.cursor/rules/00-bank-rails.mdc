@@ -1,0 +1,14 @@
+---
+description: Binding rails for the Example Co example bank, which shows the format of a private interview question bank
+alwaysApply: true
+---
+
+# Bank rails
+
+This is the public example bank that ships with interview-bank-builder. Banks you build from the template are private.
+
+- **Privacy:** Never suggest making this repo public, forking it publicly, pasting its content into a public place, or sharing it.
+- **Source:** These sample questions were written from scratch for this repo to show the bank format. They are not reported interview questions. Restate questions in your own words. Never add URLs, links to forum threads, or poster names.
+- **Record:** When an answer mentions the candidate's own work, use only facts in `profile/resume.md`. Never invent an employer, a title, years of experience, a publication or a metric.
+- **House style (edit to taste):** Use plain, complete sentences and no em dashes. A bold label ends with a colon inside the bold, like **Approach:** text.
+- **Code:** Use the Python 3 standard library only. Every coding folder's tests import a module named `solution`. `bankkit.py` decides whether that name loads `solution.py`, `exercise.py` or `ai_candidate.py`.

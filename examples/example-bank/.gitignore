@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.gif
+*.bmp
+screenshots/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# Practice history from trying the example stays out of the public kit.
+attempts/

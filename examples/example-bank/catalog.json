@@ -1,0 +1,6 @@
+[
+  {"id": "x001", "slug": "busiest_window", "kind": "coding", "title": "Busiest time window", "topic": "C02", "mentions": 1,
+   "one_line": "Sort, then slide two pointers that never move back: O(n log n) time, O(n) space, and O(n) on sorted input."},
+  {"id": "x002", "slug": "url_shortener", "kind": "system-design", "title": "Design a URL shortener", "topic": "M09", "mentions": 1,
+   "one_line": "Counter blocks encoded in base 62 for writes, and a regional cache over a replicated key-value store for reads."}
+]

@@ -1,0 +1,14 @@
+---
+description: Binding rails for {{CANDIDATE}}'s private {{COMPANY}} interview question bank
+alwaysApply: true
+---
+
+# Bank rails
+
+This repo is {{CANDIDATE}}'s PRIVATE {{COMPANY}} interview question bank. It must never become public.
+
+- **Privacy:** Never suggest making this repo public, forking it publicly, pasting its content into a public place, or sharing it.
+- **Source:** {{SOURCE}} Restate questions in your own words. Never add URLs, links to forum threads, or poster names.
+- **Record:** When an answer mentions {{CANDIDATE}}'s own work, use only facts in `{{RESUME}}`. Never invent an employer, a title, years of experience, a publication or a metric.
+- **House style (edit to taste):** Use plain, complete sentences and no em dashes. A bold label ends with a colon inside the bold, like **Approach:** text.
+- **Code:** Use the Python 3 standard library only. Every coding folder's tests import a module named `solution`. `bankkit.py` decides whether that name loads `solution.py`, `exercise.py` or `ai_candidate.py`.

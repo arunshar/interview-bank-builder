@@ -1,0 +1,9 @@
+# Keep answers out of Cursor's automatic codebase index, so they do not reach the AI's
+# context while you drill. The /grade and /reveal commands still open them on purpose.
+# INDEX.md and catalog.json are listed because they state the optimal approach.
+**/solution.py
+**/solution.md
+**/answer.md
+**/ai_review_answers.md
+INDEX.md
+catalog.json

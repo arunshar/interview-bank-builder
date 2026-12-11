@@ -1,0 +1,14 @@
+---
+description: Conventions for editing or adding bank questions, solutions, tests and tools
+globs: coding/**/solution.py,coding/**/test_solution.py,coding/**/question.md,coding/**/solution.md,tools/**,INDEX.md
+alwaysApply: false
+---
+
+# Editing the bank
+
+- **Layout:** A coding folder is `coding/{{P}}NNN_slug/` with `question.md`, `solution.md`, `solution.py`, `test_solution.py` and a generated `exercise.py`. Design, ML and behavioral folders hold `question.md` and `answer.md`.
+- **Tests:** Tests import from the module `solution` (`from solution import ...`) and never from `exercise` or `ai_candidate`. That is what lets one test file check all three targets.
+- **Regenerate:** After changing a `solution.py`, run `python3 tools/make_exercises.py {{P}}NNN` so its blank `exercise.py` matches. The blank keeps only the names that `test_solution.py` or `question.md` use. If the tests call a test-input builder inside a test method or `setUp`, add its name to `TEST_BUILDERS` in `tools/make_exercises.py` so the blank keeps it unchanged.
+- **No hints in the blank:** Read the new `exercise.py` once. It must not name the technique, a data structure or the complexity.
+- **Gates:** Before a commit, run `make gates`. Every solution must pass, every blank exercise must fail without an import error, and every AI candidate must fail.
+- **New questions:** Take the next free id after the highest in `INDEX.md`, and follow the steps in the `interview-bank-builder` skill.
