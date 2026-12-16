@@ -8,6 +8,7 @@ This folder lets you build a company question bank in a chat assistant such as P
 |---|---|
 | `SKILL.md` | The full procedure. Upload it to your Space. |
 | `SPACE_INSTRUCTIONS.md` | A short block to paste into the Space's custom instructions. |
+| `MASTER_STARTER.md` | One prompt that runs the whole session in a single thread. Start here. |
 | `STARTER_PROMPTS.md` | One prompt per stage. Paste them in order. |
 | `SESSION_HANDOFF.md` | What happened when the first bank was built, and the lessons. Upload it to the Space too. |
 | `unpack_files.py` | Saves the files that the assistant prints into your bank folder. |
