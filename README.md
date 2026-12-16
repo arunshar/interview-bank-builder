@@ -13,6 +13,8 @@ Each bank you build gets:
 
 Everything runs on the Python 3 standard library. pytest is optional, for Cursor's Test Explorer.
 
+**No Claude Code?** The [`perplexity/`](perplexity/README.md) folder is a chat-assistant edition: a portable skill, starter prompts and a tool that saves the assistant's files into a bank.
+
 ## Requirements
 
 - **Python:** 3.10 or newer. CI tests 3.10 to 3.14.
